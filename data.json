@@ -1,0 +1,44 @@
+{
+  "nombre": "Roma",
+  "descripcion": "Restaurante italiano",
+  "platos": [
+    {
+      "nombre": "Pasta Carbonara",
+      "precio": 15.99
+    },
+    {
+      "nombre": "Pizza Margarita",
+      "precio": 12.99
+    },
+    {
+      "nombre": "Risotto",
+      "precio": 18.99
+    }
+  ],
+  "promociones": [
+    {
+      "nombre": "Happy Hour",
+      "descripcion": "20% de descuento en bebidas",
+      "hora": "17:00-19:00"
+    },
+    {
+      "nombre": "Día de la Pasta",
+      "descripcion": "Compra una pasta, lleva una gratis",
+      "dia": "miércoles"
+    }
+  ],
+  "horarios": {
+    "lunes": "11:00-22:00",
+    "martes": "11:00-22:00",
+    "miércoles": "11:00-22:00",
+    "jueves": "11:00-22:00",
+    "viernes": "11:00-23:00",
+    "sábado": "12:00-23:00",
+    "domingo": "12:00-22:00"
+  },
+  "contacto": {
+    "telefono": "555-1234",
+    "correo": "info@roma.com",
+    "direccion": "Calle 123, Ciudad"
+  }
+}
